@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-12-27T23:21:44Z",
+  "fold": true,
+  "sources": [
+    {
+      "name": "anti-AD",
+      "status": "ok",
+      "entries": 113042,
+      "excluded": 0,
+      "bytes": 2179737,
+      "sha256": "c764cb0984894d531165bc108599c705de2df9957a169c0127671ac03d88e3bf",
+      "duration_ms": 769
+    },
+    {
+      "name": "AWAvenue-Ads-Rule",
+      "status": "ok",
+      "entries": 991,
+      "excluded": 0,
+      "bytes": 24129,
+      "sha256": "71d54c48fa247c54bf187ff1ed3c947194aac01d9bef22888d33eeb5459ebacc",
+      "duration_ms": 55
+    },
+    {
+      "name": "AdGuard-Chinese",
+      "status": "ok",
+      "entries": 5669,
+      "excluded": 258,
+      "bytes": 733455,
+      "sha256": "615383071972d1a4e27f40ae9163b487b566245834aa2c443789de879458d7bc",
+      "duration_ms": 1447
+    },
+    {
+      "name": "hagezi-light",
+      "status": "ok",
+      "entries": 100899,
+      "excluded": 0,
+      "bytes": 2366187,
+      "sha256": "8d8afc5ec0b0fc814fcb90a189cc1de565f9e0b6ae96905ec8de20f1fee75d78",
+      "duration_ms": 312
+    },
+    {
+      "name": "hagezi-pro",
+      "status": "ok",
+      "entries": 239274,
+      "excluded": 0,
+      "bytes": 5531245,
+      "sha256": "70edae24198db882e8df882db8d7b2d50edf00e436779e6d5b2fcffc132ecf2c",
+      "duration_ms": 152
+    },
+    {
+      "name": "Cats-Team-AdRules",
+      "status": "ok",
+      "entries": 230932,
+      "excluded": 0,
+      "bytes": 6464199,
+      "sha256": "bf530dae9cafccdd7e0b84149cb3483dd837b6936f22695fc5c340abcf5da925",
+      "duration_ms": 610
+    }
+  ],
+  "whitelist_extra": [
+    {
+      "name": "trackerslist",
+      "status": "ok",
+      "domains": 117,
+      "duration_ms": 194
+    }
+  ],
+  "outputs": [
+    {
+      "file": "mosdns/lite.txt",
+      "count": 167718,
+      "previous": 158622
+    },
+    {
+      "file": "adguard/lite.txt",
+      "count": 167718,
+      "previous": 158622
+    },
+    {
+      "file": "dnsmasq/lite.conf",
+      "count": 167718,
+      "previous": 158622
+    },
+    {
+      "file": "smartdns/lite.conf",
+      "count": 167718,
+      "previous": 158622
+    },
+    {
+      "file": "mosdns/full.txt",
+      "count": 372444,
+      "previous": 371186
+    },
+    {
+      "file": "adguard/full.txt",
+      "count": 372444,
+      "previous": 371186
+    },
+    {
+      "file": "dnsmasq/full.conf",
+      "count": 372444,
+      "previous": 371186
+    },
+    {
+      "file": "smartdns/full.conf",
+      "count": 372444,
+      "previous": 371186
+    },
+    {
+      "file": "mosdns/cn.txt",
+      "count": 105429,
+      "previous": 103598
+    },
+    {
+      "file": "adguard/cn.txt",
+      "count": 105429,
+      "previous": 103598
+    },
+    {
+      "file": "dnsmasq/cn.conf",
+      "count": 105429,
+      "previous": 103598
+    },
+    {
+      "file": "smartdns/cn.conf",
+      "count": 105429,
+      "previous": 103598
+    },
+    {
+      "file": "mosdns/mini.txt",
+      "count": 6539,
+      "previous": 6832
+    },
+    {
+      "file": "adguard/mini.txt",
+      "count": 6539,
+      "previous": 6832
+    },
+    {
+      "file": "dnsmasq/mini.conf",
+      "count": 6539,
+      "previous": 6832
+    },
+    {
+      "file": "smartdns/mini.conf",
+      "count": 6539,
+      "previous": 6832
+    }
+  ]
+}
