@@ -17,3 +17,10 @@ tmp/
 # 编辑器
 .idea/
 .vscode/
+
+# AI 助手项目记忆（本地维护，不入库）
+/AGENTS.md
+/.agents/
+
+# IDE 与工具缓存（本地生成，不入库）
+.vs/
